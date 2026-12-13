@@ -1,0 +1,426 @@
+{
+ "repo": "advokatplovdiv/court-archive-legalacts-w7",
+ "updated": "2026-12-13 20:32 UTC",
+ "tasks": [
+  {
+   "court": "os_sofia_oblast",
+   "label": "ОС София-област",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "върви",
+   "at": "2020 вид 05 № 699",
+   "decisions": 196,
+   "other": 209
+  },
+  {
+   "court": "os_lovech",
+   "label": "ОС Ловеч",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_razgrad",
+   "label": "ОС Разград",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_sofia_grad",
+   "label": "АдмС София-град",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_veliko_tarnovo",
+   "label": "АдмС Велико Търново",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_dobrich",
+   "label": "АдмС Добрич",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_razgrad",
+   "label": "АдмС Разград",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_st_zagora",
+   "label": "РС Ст.Загора",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_yambol",
+   "label": "РС Ямбол",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_asenovgrad",
+   "label": "РС Асеновград",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_botevgrad",
+   "label": "РС Ботевград",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_sandanski",
+   "label": "РС Сандански",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_slivnitsa",
+   "label": "РС Сливница",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_karnobat",
+   "label": "РС Карнобат",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_troyan",
+   "label": "РС Троян",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_panagyurishte",
+   "label": "РС Панагюрище",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_balchik",
+   "label": "РС Балчик",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_momchilgrad",
+   "label": "РС Момчилград",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_galabovo",
+   "label": "РС Гълъбово",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_topolovgrad",
+   "label": "РС Тополовград",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_malko_tarnovo",
+   "label": "РС Малко Търново",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_sofia_oblast",
+   "label": "ОС София-област",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 196,
+   "other": 209
+  },
+  {
+   "court": "os_lovech",
+   "label": "ОС Ловеч",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_razgrad",
+   "label": "ОС Разград",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_sofia_grad",
+   "label": "АдмС София-град",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_veliko_tarnovo",
+   "label": "АдмС Велико Търново",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_dobrich",
+   "label": "АдмС Добрич",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_razgrad",
+   "label": "АдмС Разград",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_st_zagora",
+   "label": "РС Ст.Загора",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_yambol",
+   "label": "РС Ямбол",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_asenovgrad",
+   "label": "РС Асеновград",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_botevgrad",
+   "label": "РС Ботевград",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_sandanski",
+   "label": "РС Сандански",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_slivnitsa",
+   "label": "РС Сливница",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_karnobat",
+   "label": "РС Карнобат",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_troyan",
+   "label": "РС Троян",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_panagyurishte",
+   "label": "РС Панагюрище",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_balchik",
+   "label": "РС Балчик",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_momchilgrad",
+   "label": "РС Момчилград",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_galabovo",
+   "label": "РС Гълъбово",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_topolovgrad",
+   "label": "РС Тополовград",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_malko_tarnovo",
+   "label": "РС Малко Търново",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  }
+ ]
+}
