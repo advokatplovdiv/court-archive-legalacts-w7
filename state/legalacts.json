@@ -1,14 +1,14 @@
 {
  "task": 1,
  "year_i": 5,
- "kind_i": 0,
- "n": 304,
+ "kind_i": 1,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_sofia_oblast"
  ],
  "pause_until": 0,
- "cycle_reqs": 16,
- "disc": 1,
+ "cycle_reqs": 1026,
+ "disc": 0,
  "blocked_runs": 0
 }
