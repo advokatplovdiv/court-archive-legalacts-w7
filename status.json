@@ -1,13 +1,13 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w7",
- "updated": "2026-12-15 00:53 UTC",
+ "updated": "2026-12-15 00:56 UTC",
  "tasks": [
   {
    "court": "os_sofia_oblast",
    "label": "ОС София-област",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2947,
    "other": 2451
@@ -17,10 +17,10 @@
    "label": "ОС Ловеч",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 05 № 39",
+   "decisions": 17,
+   "other": 19
   },
   {
    "court": "os_razgrad",
@@ -229,8 +229,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 17,
+   "other": 19
   },
   {
    "court": "os_razgrad",
