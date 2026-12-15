@@ -2,13 +2,13 @@
  "task": 1,
  "year_i": 3,
  "kind_i": 1,
- "n": 35,
- "misses": 33,
+ "n": 535,
+ "misses": 66,
  "done_tasks": [
   "os_sofia_oblast"
  ],
  "pause_until": 0,
- "cycle_reqs": 52,
+ "cycle_reqs": 1097,
  "disc": 1,
  "blocked_runs": 0
 }
