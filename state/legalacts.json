@@ -1,15 +1,15 @@
 {
  "task": 2,
  "year_i": 2,
- "kind_i": 0,
- "n": 182,
- "misses": 0,
+ "kind_i": 1,
+ "n": 289,
+ "misses": 14,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech"
  ],
  "pause_until": 0,
- "cycle_reqs": 0,
+ "cycle_reqs": 730,
  "disc": 1,
- "blocked_runs": 1
+ "blocked_runs": 0
 }
