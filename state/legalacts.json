@@ -10,14 +10,10 @@
   "os_razgrad"
  ],
  "pause_until": 0,
- "cycle_reqs": 714,
+ "cycle_reqs": 900,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
-  [
-   1,
-   2017
-  ],
   [
    1,
    2016
@@ -112,6 +108,11 @@
     "probed": 78,
     "found_cases": 3,
     "acts": 3
+   },
+   "2017": {
+    "probed": 92,
+    "found_cases": 4,
+    "acts": 4
    }
   }
  }
