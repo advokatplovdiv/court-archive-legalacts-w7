@@ -1,6 +1,6 @@
 {
  "task": 3,
- "year_i": 1,
+ "year_i": 2,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -10,7 +10,7 @@
   "os_razgrad"
  ],
  "pause_until": 0,
- "cycle_reqs": 1174,
+ "cycle_reqs": 1398,
  "disc": 0,
  "blocked_runs": 0
 }
