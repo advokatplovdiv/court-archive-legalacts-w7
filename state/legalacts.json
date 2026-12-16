@@ -16,10 +16,6 @@
  "gapq": [
   [
    3,
-   2019
-  ],
-  [
-   3,
    2018
   ]
  ],
@@ -123,6 +119,11 @@
   },
   "adms_sofia_grad": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
