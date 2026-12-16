@@ -16,10 +16,6 @@
  "gapq": [
   [
    1,
-   2020
-  ],
-  [
-   1,
    2019
   ],
   [
@@ -107,6 +103,13 @@
     "probed": 306,
     "found_cases": 18,
     "acts": 18
+   }
+  },
+  "os_lovech": {
+   "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
