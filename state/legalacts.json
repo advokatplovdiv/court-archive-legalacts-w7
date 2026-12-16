@@ -9,8 +9,8 @@
   "os_lovech",
   "os_razgrad"
  ],
- "pause_until": 1797409232.127672,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 397,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
@@ -108,9 +108,9 @@
     "acts": 13
    },
    "2015": {
-    "probed": 93,
-    "found_cases": 1,
-    "acts": 1
+    "probed": 225,
+    "found_cases": 3,
+    "acts": 3
    }
   }
  },
@@ -1340,5 +1340,5 @@
    243
   ]
  ],
- "gi": 93
+ "gi": 225
 }
