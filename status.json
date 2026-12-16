@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w7",
- "updated": "2026-12-16 10:56 UTC",
+ "updated": "2026-12-16 11:17 UTC",
  "tasks": [
   {
    "court": "os_sofia_oblast",
@@ -38,9 +38,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2017 вид 07 № 170",
-   "decisions": 9,
-   "other": 97
+   "at": "2017 вид 07 № 222",
+   "decisions": 13,
+   "other": 129
   },
   {
    "court": "adms_veliko_tarnovo",
@@ -219,8 +219,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 9,
-   "other": 97
+   "decisions": 13,
+   "other": 129
   },
   {
    "court": "adms_veliko_tarnovo",
