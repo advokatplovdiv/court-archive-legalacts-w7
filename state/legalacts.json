@@ -16,10 +16,6 @@
  "gapq": [
   [
    2,
-   2019
-  ],
-  [
-   2,
    2018
   ],
   [
@@ -115,6 +111,11 @@
   },
   "os_razgrad": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
