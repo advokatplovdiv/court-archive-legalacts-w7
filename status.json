@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w7",
- "updated": "2026-12-21 20:32 UTC",
+ "updated": "2026-12-21 21:03 UTC",
  "tasks": [
   {
    "court": "os_sofia_oblast",
@@ -38,19 +38,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2015 вид 07 № 8654",
-   "decisions": 10748,
-   "other": 12176
-  },
-  {
-   "court": "adms_dobrich",
-   "label": "АдмС Добрич",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "at": "2015 вид 07 № 8739",
+   "decisions": 10797,
+   "other": 12200
   },
   {
    "court": "rs_st_zagora",
@@ -167,76 +157,6 @@
    "label": "РС Гълъбово",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "os_sofia_oblast",
-   "label": "ОС София-област",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 2995,
-   "other": 2455
-  },
-  {
-   "court": "os_lovech",
-   "label": "ОС Ловеч",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 1864,
-   "other": 2139
-  },
-  {
-   "court": "os_razgrad",
-   "label": "ОС Разград",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 1152,
-   "other": 856
-  },
-  {
-   "court": "adms_sofia_grad",
-   "label": "АдмС София-град",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 10748,
-   "other": 12176
-  },
-  {
-   "court": "adms_veliko_tarnovo",
-   "label": "АдмС Велико Търново",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_dobrich",
-   "label": "АдмС Добрич",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_razgrad",
-   "label": "АдмС Разград",
-   "phase": 2,
-   "years": "2014-2010",
    "state": "чака",
    "at": "",
    "decisions": 0,
