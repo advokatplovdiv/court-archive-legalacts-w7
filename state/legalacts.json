@@ -1,17 +1,18 @@
 {
- "task": 3,
- "year_i": 6,
+ "task": 4,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
+ "n": 35,
  "misses": 0,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
-  "os_razgrad"
+  "os_razgrad",
+  "adms_sofia_grad"
  ],
- "pause_until": 0,
- "cycle_reqs": 1356,
- "disc": 0,
+ "pause_until": 1797978268.8132873,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
@@ -144,44 +145,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2020,
-   "07"
-  ],
-  [
-   2020,
-   "06"
-  ],
-  [
-   2019,
-   "07"
-  ],
-  [
-   2019,
-   "06"
-  ],
-  [
-   2018,
-   "07"
-  ],
-  [
-   2018,
-   "06"
-  ],
-  [
-   2017,
-   "06"
-  ],
-  [
-   2016,
-   "06"
-  ],
-  [
-   2015,
-   "06"
-  ]
- ],
- "vi": 9
+ }
 }
