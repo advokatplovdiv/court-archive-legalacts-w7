@@ -1,32 +1,727 @@
 [
- {"court": "os_sofia_oblast", "label": "ОС София-област", "code": "DC180", "phase": 1, "kinds": ["05", "01", "09"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 2411, "miss": {"05": 50}},
- {"court": "os_lovech", "label": "ОС Ловеч", "code": "DC430", "phase": 1, "kinds": ["05", "01", "09"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 1544, "miss": {"05": 50}},
- {"court": "os_razgrad", "label": "ОС Разград", "code": "DC330", "phase": 1, "kinds": ["05", "01", "09"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 905, "miss": {"05": 50}},
- {"court": "adms_sofia_grad", "label": "АдмС София-град", "code": "AD701", "phase": 1, "kinds": ["07", "06"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 18347, "last_act_year": 2026},
- {"court": "rs_st_zagora", "label": "РС Ст.Загора", "code": "RC553", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 10358, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_yambol", "label": "РС Ямбол", "code": "RC233", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 6104, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_asenovgrad", "label": "РС Асеновград", "code": "RC531", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 4215, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_botevgrad", "label": "РС Ботевград", "code": "RC181", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 3383, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_sandanski", "label": "РС Сандански", "code": "RC125", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 2680, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_slivnitsa", "label": "РС Сливница", "code": "RC189", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 2310, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_karnobat", "label": "РС Карнобат", "code": "RC213", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 2047, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_troyan", "label": "РС Троян", "code": "RC434", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 1740, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_panagyurishte", "label": "РС Панагюрище", "code": "RC523", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 1440, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_balchik", "label": "РС Балчик", "code": "RC321", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 1316, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_momchilgrad", "label": "РС Момчилград", "code": "RC515", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 1115, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_galabovo", "label": "РС Гълъбово", "code": "RC555", "phase": 1, "kinds": ["01", "02"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 885, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_st_zagora", "label": "РС Ст.Загора", "code": "RC553", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 10358, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_yambol", "label": "РС Ямбол", "code": "RC233", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 6104, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_asenovgrad", "label": "РС Асеновград", "code": "RC531", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 4215, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_botevgrad", "label": "РС Ботевград", "code": "RC181", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 3383, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_sandanski", "label": "РС Сандански", "code": "RC125", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 2680, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_slivnitsa", "label": "РС Сливница", "code": "RC189", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 2310, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_karnobat", "label": "РС Карнобат", "code": "RC213", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 2047, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_troyan", "label": "РС Троян", "code": "RC434", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 1740, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_panagyurishte", "label": "РС Панагюрище", "code": "RC523", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 1440, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_balchik", "label": "РС Балчик", "code": "RC321", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 1316, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_momchilgrad", "label": "РС Момчилград", "code": "RC515", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 1115, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_galabovo", "label": "РС Гълъбово", "code": "RC555", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 885, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_topolovgrad", "label": "РС Тополовград", "code": "RC232", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 549, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true},
- {"court": "rs_malko_tarnovo", "label": "РС Малко Търново", "code": "RC214", "phase": 2, "kinds": ["01", "02"], "case_years": [2014, 2013, 2012, 2011, 2010], "size_2021": 373, "only_case_kinds": {"02": ["АНД", "ЧАНД"]}, "only_decisions": true}
+ {
+  "court": "os_sofia_oblast",
+  "label": "ОС София-област",
+  "code": "DC180",
+  "phase": 1,
+  "kinds": [
+   "05",
+   "01",
+   "09"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 2411,
+  "miss": {
+   "05": 50
+  }
+ },
+ {
+  "court": "os_lovech",
+  "label": "ОС Ловеч",
+  "code": "DC430",
+  "phase": 1,
+  "kinds": [
+   "05",
+   "01",
+   "09"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 1544,
+  "miss": {
+   "05": 50
+  }
+ },
+ {
+  "court": "os_razgrad",
+  "label": "ОС Разград",
+  "code": "DC330",
+  "phase": 1,
+  "kinds": [
+   "05",
+   "01",
+   "09"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 905,
+  "miss": {
+   "05": 50
+  }
+ },
+ {
+  "court": "adms_sofia_grad",
+  "label": "АдмС София-град",
+  "code": "AD701",
+  "phase": 1,
+  "kinds": [
+   "07",
+   "06"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 18347,
+  "last_act_year": 2026
+ },
+ {
+  "court": "rs_st_zagora",
+  "label": "РС Ст.Загора",
+  "code": "RC553",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 10358,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_asenovgrad",
+  "label": "РС Асеновград",
+  "code": "RC531",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 4215,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_botevgrad",
+  "label": "РС Ботевград",
+  "code": "RC181",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 3383,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_sandanski",
+  "label": "РС Сандански",
+  "code": "RC125",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 2680,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_slivnitsa",
+  "label": "РС Сливница",
+  "code": "RC189",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 2310,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_karnobat",
+  "label": "РС Карнобат",
+  "code": "RC213",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 2047,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_troyan",
+  "label": "РС Троян",
+  "code": "RC434",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 1740,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_panagyurishte",
+  "label": "РС Панагюрище",
+  "code": "RC523",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 1440,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_balchik",
+  "label": "РС Балчик",
+  "code": "RC321",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 1316,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_momchilgrad",
+  "label": "РС Момчилград",
+  "code": "RC515",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 1115,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_galabovo",
+  "label": "РС Гълъбово",
+  "code": "RC555",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 885,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_st_zagora",
+  "label": "РС Ст.Загора",
+  "code": "RC553",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 10358,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_yambol",
+  "label": "РС Ямбол",
+  "code": "RC233",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 6104,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_asenovgrad",
+  "label": "РС Асеновград",
+  "code": "RC531",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 4215,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_botevgrad",
+  "label": "РС Ботевград",
+  "code": "RC181",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 3383,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_sandanski",
+  "label": "РС Сандански",
+  "code": "RC125",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 2680,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_slivnitsa",
+  "label": "РС Сливница",
+  "code": "RC189",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 2310,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_karnobat",
+  "label": "РС Карнобат",
+  "code": "RC213",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 2047,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_troyan",
+  "label": "РС Троян",
+  "code": "RC434",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 1740,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_panagyurishte",
+  "label": "РС Панагюрище",
+  "code": "RC523",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 1440,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_balchik",
+  "label": "РС Балчик",
+  "code": "RC321",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 1316,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_momchilgrad",
+  "label": "РС Момчилград",
+  "code": "RC515",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 1115,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_galabovo",
+  "label": "РС Гълъбово",
+  "code": "RC555",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 885,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_topolovgrad",
+  "label": "РС Тополовград",
+  "code": "RC232",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 549,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_malko_tarnovo",
+  "label": "РС Малко Търново",
+  "code": "RC214",
+  "phase": 2,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2010
+  ],
+  "size_2021": 373,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ }
 ]
