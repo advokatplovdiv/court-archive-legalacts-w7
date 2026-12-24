@@ -2,8 +2,8 @@
  "task": 4,
  "year_i": 2,
  "kind_i": 0,
- "n": 1217,
- "misses": 17,
+ "n": 1441,
+ "misses": 11,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
@@ -11,7 +11,7 @@
   "adms_sofia_grad"
  ],
  "pause_until": 0,
- "cycle_reqs": 406,
+ "cycle_reqs": 895,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
