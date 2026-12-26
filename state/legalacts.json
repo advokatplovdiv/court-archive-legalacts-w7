@@ -1,20 +1,25 @@
 {
  "task": 4,
- "year_i": 3,
- "kind_i": 1,
- "n": 3832,
- "misses": 118,
+ "year_i": 4,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
   "os_razgrad",
   "adms_sofia_grad"
  ],
- "pause_until": 1798271448.5227137,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 64,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2017
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_sofia_oblast": {
