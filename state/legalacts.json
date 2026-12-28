@@ -1,6 +1,6 @@
 {
- "task": 4,
- "year_i": 6,
+ "task": 5,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -8,13 +8,19 @@
   "os_sofia_oblast",
   "os_lovech",
   "os_razgrad",
-  "adms_sofia_grad"
+  "adms_sofia_grad",
+  "rs_st_zagora"
  ],
  "pause_until": 0,
- "cycle_reqs": 364,
+ "cycle_reqs": 588,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   5,
+   2020
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_sofia_oblast": {
