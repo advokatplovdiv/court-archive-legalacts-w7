@@ -2,7 +2,7 @@
  "task": 5,
  "year_i": 2,
  "kind_i": 1,
- "n": 176,
+ "n": 421,
  "misses": 6,
  "done_tasks": [
   "os_sofia_oblast",
@@ -12,7 +12,7 @@
   "rs_st_zagora"
  ],
  "pause_until": 0,
- "cycle_reqs": 392,
+ "cycle_reqs": 882,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
