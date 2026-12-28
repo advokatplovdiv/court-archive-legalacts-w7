@@ -1,8 +1,8 @@
 {
  "task": 4,
- "year_i": 5,
- "kind_i": 1,
- "n": 3110,
+ "year_i": 6,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_sofia_oblast",
@@ -10,11 +10,16 @@
   "os_razgrad",
   "adms_sofia_grad"
  ],
- "pause_until": 1798442704.7164109,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 364,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2015
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_sofia_oblast": {
