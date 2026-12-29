@@ -15,12 +15,7 @@
  "cycle_reqs": 975,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   5,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_sofia_oblast": {
