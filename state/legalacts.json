@@ -12,10 +12,15 @@
   "rs_st_zagora"
  ],
  "pause_until": 0,
- "cycle_reqs": 527,
+ "cycle_reqs": 975,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   5,
+   2019
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_sofia_oblast": {
@@ -210,5 +215,24 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2020,
+   "01"
+  ],
+  [
+   2020,
+   "02"
+  ],
+  [
+   2019,
+   "01"
+  ],
+  [
+   2019,
+   "02"
+  ]
+ ],
+ "vi": 4
 }
