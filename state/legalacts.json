@@ -1,9 +1,9 @@
 {
  "task": 6,
- "year_i": 2,
- "kind_i": 1,
- "n": 704,
- "misses": 1,
+ "year_i": 3,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
@@ -12,11 +12,16 @@
   "rs_st_zagora",
   "rs_sandanski"
  ],
- "pause_until": 1798572649.6624174,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 521,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   6,
+   2018
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_sofia_oblast": {
