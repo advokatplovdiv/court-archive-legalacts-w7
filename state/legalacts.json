@@ -1,9 +1,9 @@
 {
  "task": 7,
  "year_i": 0,
- "kind_i": 0,
- "n": 532,
- "misses": 28,
+ "kind_i": 1,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
@@ -14,8 +14,8 @@
   "rs_slivnitsa"
  ],
  "pause_until": 0,
- "cycle_reqs": 423,
- "disc": 1,
+ "cycle_reqs": 1126,
+ "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
