@@ -2,8 +2,8 @@
  "task": 6,
  "year_i": 5,
  "kind_i": 1,
- "n": 484,
- "misses": 2,
+ "n": 705,
+ "misses": 16,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
@@ -12,8 +12,8 @@
   "rs_st_zagora",
   "rs_sandanski"
  ],
- "pause_until": 0,
- "cycle_reqs": 1032,
+ "pause_until": 1798615869.9038005,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
