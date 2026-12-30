@@ -1,9 +1,9 @@
 {
  "task": 6,
- "year_i": 5,
- "kind_i": 1,
- "n": 1034,
- "misses": 1,
+ "year_i": 6,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
@@ -13,10 +13,15 @@
   "rs_sandanski"
  ],
  "pause_until": 0,
- "cycle_reqs": 508,
- "disc": 1,
+ "cycle_reqs": 1211,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   6,
+   2015
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_sofia_oblast": {
