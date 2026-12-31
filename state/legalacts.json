@@ -1,9 +1,9 @@
 {
  "task": 8,
- "year_i": 2,
- "kind_i": 1,
- "n": 234,
- "misses": 1,
+ "year_i": 3,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
@@ -15,10 +15,15 @@
   "rs_karnobat"
  ],
  "pause_until": 0,
- "cycle_reqs": 0,
- "disc": 1,
- "blocked_runs": 1,
- "gapq": [],
+ "cycle_reqs": 908,
+ "disc": 0,
+ "blocked_runs": 0,
+ "gapq": [
+  [
+   8,
+   2018
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_sofia_oblast": {
