@@ -1,9 +1,9 @@
 {
- "task": 7,
- "year_i": 6,
+ "task": 8,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 507,
+ "misses": 43,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
@@ -11,11 +11,12 @@
   "adms_sofia_grad",
   "rs_st_zagora",
   "rs_sandanski",
-  "rs_slivnitsa"
+  "rs_slivnitsa",
+  "rs_karnobat"
  ],
  "pause_until": 0,
- "cycle_reqs": 768,
- "disc": 0,
+ "cycle_reqs": 1347,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
