@@ -2,8 +2,8 @@
  "task": 9,
  "year_i": 2,
  "kind_i": 0,
- "n": 373,
- "misses": 7,
+ "n": 639,
+ "misses": 32,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
@@ -16,7 +16,7 @@
   "rs_troyan"
  ],
  "pause_until": 0,
- "cycle_reqs": 417,
+ "cycle_reqs": 973,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
