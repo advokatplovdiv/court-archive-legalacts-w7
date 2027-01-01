@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w7",
- "updated": "2027-01-01 10:36 UTC",
+ "updated": "2027-01-01 11:06 UTC",
  "tasks": [
   {
    "court": "os_sofia_oblast",
@@ -95,7 +95,7 @@
    "label": "РС Троян",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "from": "",
    "decisions": 2126,
@@ -106,10 +106,10 @@
    "label": "РС Панагюрище",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
+   "state": "върви",
+   "at": "2020 вид 01 № 451",
    "from": "",
-   "decisions": 0,
+   "decisions": 36,
    "other": 0
   },
   {
@@ -241,7 +241,7 @@
    "state": "чака",
    "at": "",
    "from": "",
-   "decisions": 0,
+   "decisions": 36,
    "other": 0
   },
   {

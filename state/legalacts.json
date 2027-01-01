@@ -1,9 +1,9 @@
 {
- "task": 8,
- "year_i": 6,
+ "task": 9,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 451,
+ "misses": 22,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
@@ -12,11 +12,12 @@
   "rs_st_zagora",
   "rs_sandanski",
   "rs_slivnitsa",
-  "rs_karnobat"
+  "rs_karnobat",
+  "rs_troyan"
  ],
  "pause_until": 0,
- "cycle_reqs": 240,
- "disc": 0,
+ "cycle_reqs": 750,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
@@ -309,5 +310,6 @@
     "acts": 0
    }
   }
- }
+ },
+ "empty_run": 0
 }
