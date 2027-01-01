@@ -1,9 +1,9 @@
 {
  "task": 8,
- "year_i": 5,
- "kind_i": 1,
- "n": 780,
- "misses": 30,
+ "year_i": 6,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_sofia_oblast",
   "os_lovech",
@@ -14,11 +14,16 @@
   "rs_slivnitsa",
   "rs_karnobat"
  ],
- "pause_until": 1798798834.595608,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 240,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   8,
+   2015
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_sofia_oblast": {
