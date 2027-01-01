@@ -2,7 +2,7 @@
  "task": 8,
  "year_i": 5,
  "kind_i": 1,
- "n": 338,
+ "n": 654,
  "misses": 0,
  "done_tasks": [
   "os_sofia_oblast",
@@ -15,7 +15,7 @@
   "rs_karnobat"
  ],
  "pause_until": 0,
- "cycle_reqs": 531,
+ "cycle_reqs": 1137,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
