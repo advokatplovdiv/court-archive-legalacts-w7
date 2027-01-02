@@ -1,8 +1,8 @@
 {
  "task": 9,
  "year_i": 4,
- "kind_i": 0,
- "n": 768,
+ "kind_i": 1,
+ "n": 28,
  "misses": 1,
  "done_tasks": [
   "os_sofia_oblast",
@@ -16,7 +16,7 @@
   "rs_troyan"
  ],
  "pause_until": 0,
- "cycle_reqs": 457,
+ "cycle_reqs": 935,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
